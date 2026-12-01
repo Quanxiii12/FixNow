@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# PyCharm
+.idea/
+
+# Local application database
+data/*.db
+data/*.sqlite3
+# Private n8n workflow export
+/workflows/FixNow - Save Requests.json
