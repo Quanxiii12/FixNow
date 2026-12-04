@@ -353,11 +353,10 @@ The current development environment has been tested on macOS with an Apple M2 pr
 ### 7.2. Clone the Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/Quanxiii12/FixNow.git
 cd FixNow
 ```
 
-Replace the placeholder with the actual repository URL after the project is published.
 
 ### 7.3. Create a Virtual Environment
 
@@ -628,25 +627,25 @@ The following screenshots demonstrate the FixNow workflow, customer interaction,
 
 ### 1. System Workflow
 
-The n8n workflow handles incoming requests, validates required fields, prevents duplicate submissions, stores requests, and routes manager notifications.
+The n8n workflow validates incoming requests, prevents duplicate submissions, stores requests, and routes manager notifications.
 
 ![FixNow System Workflow](docs/screenshots/01-workflow.jpg)
 
 ### 2. Telegram Bot Interaction
 
-The customer communicates with the FixNow Telegram bot, describes the appliance problem, and receives confirmation after submitting the request.
+The customer describes the appliance problem through Telegram and receives confirmation after submitting the request.
 
 ![FixNow Telegram Bot Interaction](docs/screenshots/02-telegram-chat.jpg)
 
 ### 3. Manager Notifications
 
-When a request requires human review, the manager receives a Telegram notification containing the customer's details and structured repair information.
+When a request requires human review, the manager receives a Telegram notification with the structured repair information.
 
 ![FixNow Manager Notifications](docs/screenshots/03-manager-alerts.jpg)
 
 ### 4. Google Sheets — Request Storage
 
-Validated requests are automatically added to the Google Sheets register, including category, priority, appliance details, and review status.
+Validated requests are automatically added to the Google Sheets register.
 
 ![FixNow Google Sheets Request Register](docs/screenshots/04-google-sheets.jpg)
 ---
