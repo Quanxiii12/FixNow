@@ -622,6 +622,33 @@ The project focuses on solving a practical operational problem rather than demon
 
 It illustrates how AI can be integrated into a controlled business process where deterministic application logic, data persistence, and human oversight remain essential.
 
+## 16. Screenshots & Demonstration
+
+The following screenshots demonstrate the FixNow workflow, customer interaction, manager notifications, and request storage.
+
+### 1. System Workflow
+
+The n8n workflow handles incoming requests, validates required fields, prevents duplicate submissions, stores requests, and routes manager notifications.
+
+![FixNow System Workflow](docs/screenshots/01-workflow.jpg)
+
+### 2. Telegram Bot Interaction
+
+The customer communicates with the FixNow Telegram bot, describes the appliance problem, and receives confirmation after submitting the request.
+
+![FixNow Telegram Bot Interaction](docs/screenshots/02-telegram-chat.jpg)
+
+### 3. Manager Notifications
+
+When a request requires human review, the manager receives a Telegram notification containing the customer's details and structured repair information.
+
+![FixNow Manager Notifications](docs/screenshots/03-manager-alerts.jpg)
+
+### 4. Google Sheets — Request Storage
+
+Validated requests are automatically added to the Google Sheets register, including category, priority, appliance details, and review status.
+
+![FixNow Google Sheets Request Register](docs/screenshots/04-google-sheets.jpg)
 ---
 
 **FixNow**
